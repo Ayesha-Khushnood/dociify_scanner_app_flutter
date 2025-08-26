@@ -22,8 +22,26 @@ flutter pub get
 # Run the app
 flutter run
 ```
+## 📷 Screenshots
+
+## 📷 Screenshots
+
+<p float="left">
+  <img src="https://github.com/user-attachments/assets/2380b7dc-ab82-4c8b-814d-04b22636f166" width="250" />
+  <img src="https://github.com/user-attachments/assets/6a66a149-0427-4d0f-8420-484a31d6e072" width="250" />
+  <img src="https://github.com/user-attachments/assets/d4170c99-569f-4896-ba8e-5990295ed393" width="250" />
+</p>
+
+<p float="left">
+  <img src="https://github.com/user-attachments/assets/a658c253-7eb8-4098-bc9a-c25123ac664e" width="250" />
+  <img src="https://github.com/user-attachments/assets/4f043eef-35a9-4d40-a435-a67a8c6c5431" width="250" />
+  <img src="https://github.com/user-attachments/assets/b0155060-fd06-453c-8b57-6ca91cf57dc3" width="250" />
+  <img src="https://github.com/user-attachments/assets/50949446-0c69-4362-852c-bfd2d7b25acb" width="250" />
+</p>
 
 ## 🛠️ Built With
+
+
 
 - **Flutter** - Cross-platform framework
 - **Google ML Kit** - Text recognition
